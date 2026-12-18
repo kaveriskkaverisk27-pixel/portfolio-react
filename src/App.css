@@ -1,0 +1,11 @@
+#avatar{
+  transition: width 1s,height 1s;
+  /* transition: transform 1s; */
+}
+
+#avatar:hover{
+  width: 350px;
+  height: 350px;
+
+  /* transform: scale(1,2); */
+}
